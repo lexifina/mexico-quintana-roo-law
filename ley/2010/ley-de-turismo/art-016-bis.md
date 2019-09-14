@@ -1,7 +1,8 @@
-(DEROGADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE OCTUBRE DE 2021)
-CAPÍTULO II BIS
-DEROGADO
-(DEROGADA CON EL ARTÍCULO QUE LA INTEGRAN, P.O. 19 DE OCTUBRE DE 2021)
-Sección Primera
+(REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2014)
+CAPITULO II BIS
+DE LOS TIPOS DE TURISMO
+(ADICIONADA, P.O. 22 DE DICIEMBRE DE 2014)
+SECCIÓN PRIMERA
 MODALIDADES DEL TURISMO
-Artículo 16-Bis. (DEROGADO, P.O. 19 DE OCTUBRE DE 2021)
+(REFORMADO, P.O. 22 DE DICIEMBRE DE 2014)
+Artículo 16 Bis.- La Secretaría, con el apoyo de los gobiernos municipales, las dependencias y entidades de la Administración Pública del Estado, impulsarán y realizarán programas de atracción a nivel nacional e internacional de los tipos de turismo previstos en el artículo 4 Bis de la presente ley.
