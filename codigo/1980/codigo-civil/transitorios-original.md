@@ -12,11 +12,11 @@ FARIDE CHELUJA PEREZ
 Diputado Secretario:
 GERMAN GARCIA PADILLA
 (Rúbrica)
-Dado en la residencia del Poder Ejecutivo del Estado en la ciudad de Chetumal, capital del Estado de Quintana Roo, a los ocho días del mes de Octubre de mil novecientos ochenta.
+Dado en la residencia del Poder Ejecutivo del Estado en la ciudad de Chetumal, capital del Estado de Quintana Roo, a los ocho días del mes de octubre de mil novecientos ochenta.
 El Gobernador Constitucional del Estado
 LIC. JESUS MARTINEZ ROSS
 (Rúbrica)
 El Secretario de Gobierno
 LIC. JOSE IRABIEN MEDINA
 (Rúbrica)
-N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CODIGO.
+N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
